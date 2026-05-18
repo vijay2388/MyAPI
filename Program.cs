@@ -2,6 +2,7 @@ using Microsoft.EntityFrameworkCore;
 using MyAPI.Data;
 using MyAPI.Models;
 
+//Service Configuration
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
